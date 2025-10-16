@@ -101,19 +101,15 @@ fun TataletakBoxColumnRow(modifier: Modifier) {
             contentAlignment = Alignment.Center
         ) {
             Column() {
-                Column() {
-                    Text(text = "tes 1")
-                    Text(text = "tes 2")
-                    Text(text = "tes 3")
-                }
                 Row(
                     modifier = modifier.fillMaxWidth(),
                     horizontalArrangement = Arrangement.SpaceEvenly
-                ) {
+                ){
                     Text(text = "brs 1")
                     Text(text = "brs 2")
                     Text(text = "brs 3")
                 }
+
             }
         }
         Spacer(modifier = Modifier.height(height = 10.dp))
