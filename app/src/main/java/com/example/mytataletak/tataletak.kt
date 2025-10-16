@@ -75,15 +75,15 @@ fun TataletakRowColumn(modifier: Modifier) {
     Row(modifier = modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceEvenly) {
         //kolom1
         Column (){
-        Text(text = "Komponen1Kolom1")
-        Text(text = "Komponen2Kolom1")
-        Text(text = "Komponen3Kolom1")
+        Text(text = "Kolom1")
+        Text(text = "Kolom1")
+        Text(text = "Kolom1")
         }
         //Kolom2
     Column() {
-        Text(text = "Komponen1Kolom2")
-        Text(text = "Komponen2Kolom2")
-        Text(text = "Komponen3Kolom2")
+        Text(text = "Kolom2")
+        Text(text = "Kolom2")
+        Text(text = "Kolom2")
         }
     }
 }

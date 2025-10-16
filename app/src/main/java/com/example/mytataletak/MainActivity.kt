@@ -20,7 +20,7 @@ class MainActivity : ComponentActivity() {
             MyTataletakTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
                     //panggil compos layout
-                    TataletakColumnRow(
+                    TataletakRowColumn(
                         modifier = Modifier.padding(innerPadding)
                     )
                 }
