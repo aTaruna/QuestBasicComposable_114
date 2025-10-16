@@ -55,7 +55,7 @@ fun TataletakBox(modifier: Modifier){
 fun TataletakColumnRow(modifier: Modifier) {
     Column() {
 //baris1
-        Row(modifier = modifier.fillMaxWidth(),
+        Row(modifier = modifier.padding(top = 10.dp, start = 10.dp),
             horizontalArrangement = Arrangement.SpaceEvenly) {
             Text(text = "Baris1")
             Text(text = "Baris1")
