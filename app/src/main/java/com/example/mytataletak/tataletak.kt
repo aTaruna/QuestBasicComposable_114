@@ -90,8 +90,9 @@ fun TataletakRowColumn(modifier: Modifier) {
 
 @Composable
 fun TataletakBoxColumnRow(modifier: Modifier) {
-    //val gambar = painterResource(id = R.drawable)
+
     Column {
+        //box1
         Box(
             modifier = modifier
                 .fillMaxWidth()
@@ -100,25 +101,23 @@ fun TataletakBoxColumnRow(modifier: Modifier) {
             contentAlignment = Alignment.Center
         ) {
             Column() {
-                Row(
-                    modifier = modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.SpaceEvenly
-                ) {
-                    Text(text = "Col1_Row1_Komponen1")
-                    Text(text = "Col1_Row1_Komponen2")
-                    Text(text = "Coll_Row1_Komponen3")
+                Column() {
+                    Text(text = "tes 1")
+                    Text(text = "tes 2")
+                    Text(text = "tes 3")
                 }
                 Row(
                     modifier = modifier.fillMaxWidth(),
                     horizontalArrangement = Arrangement.SpaceEvenly
                 ) {
-                    Text(text = "Coll_Row2_Komponen1")
-                    Text(text = "Col1_Row2_Komponen2")
-                    Text(text = "Coll_Row2_Komponen3")
+                    Text(text = "brs 1")
+                    Text(text = "brs 2")
+                    Text(text = "brs 3")
                 }
             }
         }
         Spacer(modifier = Modifier.height(height = 10.dp))
+        //box2
         Box(
             modifier = modifier
                 .fillMaxWidth()
@@ -126,10 +125,8 @@ fun TataletakBoxColumnRow(modifier: Modifier) {
                 .background(color = Color.Cyan),
             contentAlignment = Alignment.Center
         ) {
-
-
             Text(
-                text = "My Music",
+                text = "coba2",
                 fontSize = 50.sp,
                 color = Color.Red,
                 fontWeight = FontWeight.Bold,
