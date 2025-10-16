@@ -27,11 +27,11 @@ import androidx.compose.ui.unit.sp
 
 @Composable
 fun TataletakColumn(modifier: Modifier){
-    Column (modifier = modifier.padding(top = 20.dp, start = 20.dp, end = 20.dp)){
-        Text(text = "komponen1")
-        Text(text = "komponen2")
-        Text(text = "komponen3")
-        Text(text = "komponen4")
+    Column (){
+        Text(text = "a")
+        Text(text = "b")
+        Text(text = "c")
+        Text(text = "d")
     }
 }
 
