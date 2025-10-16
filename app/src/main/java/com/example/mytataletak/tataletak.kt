@@ -90,7 +90,6 @@ fun TataletakRowColumn(modifier: Modifier) {
 
 @Composable
 fun TataletakBoxColumnRow(modifier: Modifier) {
-
     Column {
         //box1
         Box(
@@ -109,7 +108,6 @@ fun TataletakBoxColumnRow(modifier: Modifier) {
                     Text(text = "brs 2")
                     Text(text = "brs 3")
                 }
-
             }
         }
         Spacer(modifier = Modifier.height(height = 10.dp))
@@ -131,6 +129,26 @@ fun TataletakBoxColumnRow(modifier: Modifier) {
                     alignment = Alignment.Center
                 )
             )
+        }
+        Spacer(modifier = Modifier.height(height = 10.dp))
+        //box3
+        Box(
+            modifier = modifier
+                .fillMaxWidth()
+                .height(height = 100.dp)
+                .background(color = Color.Green),
+            contentAlignment = Alignment.Center
+        ){
+            Column() {
+                Row(
+                    modifier = modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.SpaceEvenly
+                ){
+                    Text(text = "tes 1")
+                    Text(text = "tes 2")
+                    Text(text = "tes 3")
+                }
+            }
         }
     }
 }
