@@ -148,14 +148,23 @@ fun TataletakBoxColumnRow(modifier: Modifier) {
                     Text(text = "tes 2")
                     Text(text = "tes 3")
                 }
-                Row(
-                    modifier = modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.SpaceEvenly
-                ) {
-                    Text(text = "cb 1")
-                    Text(text = "cb 2")
-                    Text(text = "cb 3")
-                }
+            }
+        }
+        //box4
+        Box(
+            modifier = modifier
+                .fillMaxWidth()
+                .height(height = 100.dp)
+                .background(color = Color.Green),
+            contentAlignment = Alignment.Center
+        ){
+            Row(
+                modifier = modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.SpaceEvenly
+            ) {
+                Text(text = "cb 1")
+                Text(text = "cb 2")
+                Text(text = "cb 3")
             }
         }
     }
