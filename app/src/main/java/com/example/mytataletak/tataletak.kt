@@ -156,7 +156,7 @@ fun TataletakBoxColumnRow(modifier: Modifier) {
                 .fillMaxWidth()
                 .height(height = 100.dp)
                 .background(color = Color.Green),
-            contentAlignment = Alignment.Center
+            contentAlignment = Alignment.BottomEnd
         ){
             Column() {
                 Text(text = "cek2")
