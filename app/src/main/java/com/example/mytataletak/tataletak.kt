@@ -90,7 +90,7 @@ fun TataletakRowColumn(modifier: Modifier) {
 
 @Composable
 fun TataletakBoxColumnRow(modifier: Modifier) {
-    val gambar = painterResource(id = R.drawable.notasibalok)
+    //val gambar = painterResource(id = R.drawable)
     Column {
         Box(
             modifier = modifier
@@ -126,11 +126,8 @@ fun TataletakBoxColumnRow(modifier: Modifier) {
                 .background(color = Color.Cyan),
             contentAlignment = Alignment.Center
         ) {
-            Image(
-                painter = gambar,
-                contentDescription = null,
-                contentScale = ContentScale.Fit
-            )
+
+
             Text(
                 text = "My Music",
                 fontSize = 50.sp,
