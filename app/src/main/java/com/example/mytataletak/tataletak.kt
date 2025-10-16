@@ -120,13 +120,13 @@ fun TataletakBoxColumnRow(modifier: Modifier) {
             contentAlignment = Alignment.Center
         ) {
             Text(
-                text = "coba2",
+                text = "sip",
                 fontSize = 50.sp,
                 color = Color.Red,
                 fontWeight = FontWeight.Bold,
                 fontFamily = FontFamily.Cursive,
                 modifier = Modifier.align(
-                    alignment = Alignment.Center
+                    alignment = Alignment.CenterStart
                 )
             )
         }
